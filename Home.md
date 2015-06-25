@@ -1,6 +1,3 @@
-lines 86-90 hopefully        
-<l n="86">καί τέ με. νεικείεσκον· ἐγὼ δ᾽ οὐκ αἴτιός εἰμι·</l>
- <l n="87">ἀλλὰ <persName n="urn:cite:hmt:pers.pers8">Ζεὺς</persName>. καὶ Μοῖρα καὶ ἠεροφοῖτις Ἐρινύς·</l>
- <l n="88">οἵ τέ μοι εἰν ἀγορῇ φρεσὶν έμβαλον ἄγριον ἄτην·</l>
-  <l n="89">ἤματι τῷ, ὅτ᾽ <persName n="urn:cite:hmt:pers.pers1">Ἀχιλλῆος</persName> γέρας αὐτὸς ἀπηύρων·</l>
-        <l n="90">ἀλλὰ τί κεν ῥέξαιμι· θεὸς διὰ πάντα τελευτᾷ·</l>
+Ἥρα urn:cite:hmt:pers.pers116
+Ηρακληειην urn:cite:hmt:pers.pers71
+Αλκμηνη urn:cite:hmt:pers.pers906
