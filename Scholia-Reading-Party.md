@@ -19,7 +19,9 @@ How to Throw a Great Scholia Party in Seven Easy Steps:
  "[Koon} came from the side and unobserved at great Agamemnon and stabbed with his spear at the middle arm, underneath the elbow, and the head of the glittering spear cut its way clean through"(book 11, pg 241, ln251-253, Lattimore)
 
 στῆ δ᾽ εὐρὰξ σὺν δουρὶ λαθὼν Ἀγαμέμνονα δῖον,
+
 νύξε δέ μιν κατὰ χεῖρα μέσην ἀγκῶνος ἔνερθε,
+
 ἀντικρὺ δὲ διέσχε φαεινοῦ δουρὸς ἀκωκή.
 
 **2.** Orient your audience into your section of Scholia-
