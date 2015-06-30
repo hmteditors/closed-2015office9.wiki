@@ -7,12 +7,11 @@ Autothen ex hedrhs:  because Zenodotus did not write this, but only the one befo
 Hestaotos men kalon akouein: it is well to listen to one standing and speaking and not to interrupt or hinder him: for the “uballein” shows this: for it is difficult for one entirely skilled to speak in a tumult.  Aristarchus not recognizing this and thinking that Agamemnon was making some excuse/apology added the “there from his seat.” So first, why would he be sitting when he is wounded in the elbow? Then, he becomes so strong as to kill a boar a little later.  Thus Kotiaeus.
 
 
-our ancient greek: τοισι δε και μετεειπεν αναξ ανδρω αγαμεμνον / αυτοθεν εξ εδρησ ὀ δ᾽εν μεσσοισι αναστας/ουτω και παρα αριστοφανει εν δε τηι μασσαλιωτικηι και ______
+our ancient greek: τοισι δε και μετεειπεν αναξ ανδρω αγαμεμνον / αυτοθεν εξ εδρησ ὀ δ᾽εν μεσσοισι αναστας/ουτω και παρα αριστοφανει εν δε τηι μασσαλιωτικηι και...
 
 χιαυι τοι οσ δ αν ι ααμε μεεφ π...
 
-How to Throw a Great Scholia Party in Seven Easy Steps:
-
+How to Throw a Great Scholia Party in Five Easy Steps:
 
 
 **1.** Start with a quote to provide scholarly and historical context-
