@@ -7,10 +7,10 @@ Multiforms:
 
 -Aristarchus: autothen ex hedrhs
 
-Zenodotus: first critical editor of Homer, fl. 280 BC, first head of library at Alexandria
-Aristophanes: student of Zenodotus, c. 257-185
-Aristarchus:  student of Aristophanes, c. 220-143
-Didymus Chalcerenterus: c. 63 BC- AD 10; follower of Aristarchus at Alexandria; wrote On Aristarchus’ Recension
+Zenodotus: first critical editor of Homer, fl. 280 BC, first head of library at Alexandria  
+Aristophanes: student of Zenodotus, c. 257-185  
+Aristarchus:  student of Aristophanes, c. 220-143  
+Didymus Chalcerenterus: c. 63 BC- AD 10; follower of Aristarchus at Alexandria; wrote On Aristarchus’   Recension
 Alexander of Cotiaeum:
 
 
