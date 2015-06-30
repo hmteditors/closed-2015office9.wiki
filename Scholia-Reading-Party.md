@@ -7,7 +7,7 @@ urn:cite:hmt:vaimg.VA253RN-0424@0.205,0.0947,0.655,0.115
 εσταότος μεν καλον ακουειν: it is well to listen to one standing and speaking and not to interrupt or hinder him: for the “uballein” shows this: for it is difficult for one entirely skilled to speak in a tumult.  Aristarchus not recognizing this and thinking that Agamemnon was making some excuse/apology added the “there from his seat.” So first, why would he be sitting when he is wounded in the elbow? Then, he becomes so strong as to kill a boar a little later.  Thus Kotiaeus.
 
 
-our ancient greek: τοῖσι δὲ καὶ μετέειπεν ἂναξ ἀνδρω αγαμεμνον / ἀυτοθεν ἐξ έδρης ὁ δ᾽έν μέσσοισι ἀναστάς/ουτω καὶ παρα ἀριστοφανει ἐν δε τηῖ μασσαλιωτικηῖ καὶ χίαι τοῖσι δ' ἀνισταμενος μετέφη κρέιων αγαμεμνων· μηνίν ἀναστεναχων καὶ ὐφ έλκεος ἂλγεα πάσχων. οὓτως ὁ δίδυμοσ.
+our ancient greek: τοῖσι δὲ καὶ μετέειπεν ἂναξ ἀνδρω αγαμεμνον / ἀυτοθεν ἐξ έδρης ὁ δ᾽έν μέσσοισι ἀναστάς/ουτω καὶ παρα ἀριστοφανει ἐν δε τηῖ μασσαλιωτικηῖ καὶ χίαι τοῖσι δ' ἀνισταμενος μετέφη κρέιων αγαμεμνων· μηνίν ἀναστεναχων καὶ ὐφ έλκεος ἄλγεα πάσχων. οὕτως ὁ δίδυμοσ.
 
 How to Throw a Great Scholia Party in Five Easy Steps:
 
