@@ -35,7 +35,7 @@ How to Throw a Great Scholia Party in Five Easy Steps:
 
  1. Editors mentioned: "Aristophanes, Aristarchus, Didymus, Zenodotus, Kotiaeus"
 
- 2. City editions: Chian and Messaliot
+ 2. City editions: Chian and Messaliot (Marseille)
 
  3. Three Main Scholia: "how the three scholia work together, mention the multiform, and are attributed to which editors"
 
