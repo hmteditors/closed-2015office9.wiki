@@ -4,6 +4,13 @@ Transliteration:
 
 Rough translation:
 
+Toisi de kai meteeipen: thus also in Aristophanes. But in the Messaliot And Chian “toisi d’anistamenos metephe kreiwn agamemnwn/ mhnin anastenaxwn kai hup’ helkeos algea pasxwn”.  Thus Didymus.
+
+Autothen ex hedrhs:  because Zenodotus did not write this, but only the one before it, thus: “toisi d’anistamenos metephh kreiwn agamemnwn.”  But Agamemnwn does not (up)rightly address the people because of the pain of the wound: therefore he adds pleading in excuse “it is well for one standing to speak”, as (ws) it is clear that he is sitting.
+
+Hestaotos men kalon akouein: it is well to listen to one standing and speaking and not to interrupt or hinder him: for the “uballein” shows this: for it is difficult for one entirely skilled to speak in disarray (disorder).  Aristarchus not knowing/ignoring this and thinking that Agamemnon was making some excuse (apology) added the “there from his seat.” So first, why would he be sitting when he is wounded in the elbow? Then, he becomes so strong as to kill a boar a little later.  Thus Kotiaeus.
+
+
 Various editor input:
 Aristophanes
 Aristarchus
