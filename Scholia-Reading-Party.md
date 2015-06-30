@@ -18,6 +18,10 @@ Didimus
 Zenodotus
 Kotiaeus
 
+our ancient greek: τοι σι δε και με τε ειπ αναξ αν δρω αγαμε / αυτοθ εξ εδρ οδ εν μεκοι ει αν___/___ παρα αρι αφ__ερ δενι μασπαμ ω π ______
+
+χιαυι τοι οσ δ αν ι ααμε μεεφ π...
+
 How to Throw a Great Scholia Party in Seven Easy Steps:
 
 
