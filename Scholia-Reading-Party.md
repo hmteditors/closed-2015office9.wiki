@@ -1,13 +1,13 @@
 urn:cite:hmt:vaimg.VA253RN-0424@0.205,0.0947,0.655,0.115
 
-Toisi de kai meteeipen: thus also in Aristophanes. But in the Messaliot And Chian “standing up among them lord Agamemnon spoke/ groaning over anger and suffering pains from his wounds”.  Thus Didymus.
+Toisi de kai meteeipen: thus also in Aristophanes. But in the Mαssaliot And Chian “standing up among them lord Agamemnon spoke/ groaning over anger and suffering pains from his wounds”.  Thus Didymus.
 
 Autothen ex hedrhs:  because Zenodotus did not write this, but only the one before it, thus: “standing up among them lord Agamemnon spoke.”  But Agamemnon does not (up)rightly address the people because of the pain of the wound: therefore he adds pleading in excuse “it is well for one standing to speak”, as it is clear that he is sitting.
 
 Hestaotos men kalon akouein: it is well to listen to one standing and speaking and not to interrupt or hinder him: for the “uballein” shows this: for it is difficult for one entirely skilled to speak in a tumult.  Aristarchus not recognizing this and thinking that Agamemnon was making some excuse/apology added the “there from his seat.” So first, why would he be sitting when he is wounded in the elbow? Then, he becomes so strong as to kill a boar a little later.  Thus Kotiaeus.
 
 
-our ancient greek: τοι σι δε και με τε ειπ αναξ αν δρω αγαμε / αυτοθ εξ εδρ οδ εν μεκοι ει αν___/___ παρα αρι αφ__ερ δενι μασπαμ ω π ______
+our ancient greek: τοισι δε και μετεειπεν αναξ ανδρω αγαμεμνον / αυτοθεν εξ εδρησ ὀ δ᾽εν μεσσοισι αναστας/ουτω και παρα αριστοφανει εν δε τηι μασσαλιωτικηι και ______
 
 χιαυι τοι οσ δ αν ι ααμε μεεφ π...
 
@@ -25,31 +25,22 @@ How to Throw a Great Scholia Party in Seven Easy Steps:
 ἀντικρὺ δὲ διέσχε φαεινοῦ δουρὸς ἀκωκή.
 
 **2.** Orient your audience into your section of Scholia-
-"Welcome to Venetus A Page 253 Main Scholia 1,2(,3) [regarding the first three lines of main text]
+"Venetus A Page 253 Main Scholia 1,2(,3) [regarding lines 76-78]
 
 
-**3.** Now it's time to get down and dirty with your Scholia it's time for a...
+**3.** Discuss scholia
    Rough Translation 
 
 
-**4.** During or after this rough translation don't forget to address the main three's
+**4.** During or after this rough translation address the following
 
+ 1. Editors mentioned: "Aristophanes, Aristarchus, Didymus, Zenodotus, Kotiaeus"
 
- 1. Three Main Editors "Aristophanes, Aristarchus, Didimus" and don't forget the regionally referred to texts as well "Zenodotus, Kotiaeus"
+ 2. City editions: Chian and Messaliot
 
- 2. Three Main Scholia "how the three scholia work together, are a multi form, and are attributed to which editors"
-
- 3. And yourself! Because there are three of you and you are continuing the multiformity!
+ 3. Three Main Scholia: "how the three scholia work together, mention the multiform, and are attributed to which editors"
 
 **5.** Where does this leave us?
-"what questions remain about our editors?"
+"help with translation"
+"relationship between the editors and the layers of commentary"
 "what questions remain about Agamemnon and his sitting/standing/elbow injury"
-"anything else"
-
-
-**6.** PARTY
-
-
-**7.** **PARTY!!!**
-
-~also maybe include the sitting/standing/hurting elbow
