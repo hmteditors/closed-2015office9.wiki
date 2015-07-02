@@ -89,7 +89,7 @@ Concerning the commentary by multiple editors and editions what implications are
 |Aristarchus (according to Kotiaeus?)|ἀυτόθι εξ έδρης|There from his seat|
 
 ---
-Reconstructions
+#Reconstructions
 
 |    |    |    |   
 |:---|:---|:---|
