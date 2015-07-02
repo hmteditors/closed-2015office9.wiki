@@ -129,7 +129,7 @@ Concerning the commentary by multiple editors and editions what implications are
 
 ##Implications
  
-Each multiformity has their own implications
+Each multiform has its own implications
 - scholarly arguments
 - Agamemnon's character
 
