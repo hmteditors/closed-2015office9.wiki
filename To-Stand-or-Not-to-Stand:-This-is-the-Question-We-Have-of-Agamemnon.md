@@ -61,7 +61,7 @@ Evidence:
 |Aristarchus (according to Kotiaeus?)|ἀυτόθι εξ έδρης|There from his seat|
 
 
-#Reconstructions
+Reconstructions
 
 |    |    |    |   
 |:---|:---|:---|
@@ -76,11 +76,12 @@ Our conclusions regarding this text and its relevance are broad and decidedly op
 - scholarly opinions of such a crucial moment in the *Iliad* could be reexamined
 
 Future Paths of Inquiry
-##Expand our context 
+
+Expand our context 
 - The Venetus B scholia also mention the multiforms **εσταοτος** and **εσταοτως**
 - Look for similar phraseology in other passages of Homeric texts.  Are there trends?
 
-##Implications
+Implications
  
 Each multiform has its own implications
 - scholarly arguments
@@ -94,3 +95,25 @@ Each multiform has its own implications
 [253r]:http://www.homermultitext.org/hmt-digital/facs?urn=urn:cite:hmt:msA.253r
 [261v]:http://www.homermultitext.org/hmt-digital/facs?urn=urn:cite:hmt:msB.261v
 [Homeric Conversation]:http://chs.harvard.edu/CHS/article/display/5544
+
+
+---
+
+
+Additional Material For Potential Inclusion:
+
+|Multiform|Translation|Source|Relevance|
+|:---|:---|:---|:---|
+|τοῖσι δὲ καὶ μετέειπεν ἄναξ ἀνδρῶν αγαμεμνων <span style="color:red">αὐτόθεν ἐξ έδρης, οὐδ' ἐν μέσσοισιν ἀναστάς</span>·|And Lord Agamemnon spoke among them there <span style="color:red">from his seat, not standing up in the middle of them</span>|Venetus A Main Text Lines 76-79|this multitext explicitly states that Agamemnon is sitting|
+|τοῖσι δὲ καὶ μετέειπεν ἂναξ ἀνδρων αγαμεμνων ἀυτοθεν ἐξ έδρης <span style="color:red">ὁ δ᾽έν μέσσοισι ἀναστάς</span>·|Agamemnon, Lord of Men, spoke among them <span style="color:red">from his seat</span>, and he <span style="color:red">stood up</span> in the middle of them|Venetus A Lemma of Main Scholia 1 Aristophanes|this multitext...| 
+|τοῖσι δ' <span style="color:red">ἀνισταμενος</span> μετέφη κρέιων αγαμεμνων· μηνίν ἀναστεναχων καὶ ὐφ έλκεος ἄλγεα πάσχων.|And Lord Agamemnon <span style="color:red">standing among them</span> spoke/Groaning over anger and suffering pains because of his wound|Venetus A Scholia 1 Messaliot, Chian, Didymus|this multitext...|
+|<span style="color:red">τοῖσι δ' ἀνισταμενος</span> μετεφη κρεῖων αγαμεμνων·|And Lord Agamemnon <span style="color:red">standing among them spoke</span>|Zenodotus Venetus A Scholia 2|this multitext states that Agamemnon is explicitly standing|
+|ἀυτόθι εξ έδρης μετεφη κρεῖων αγαμεμνων|There from his seat [Lord Agamemnon] standing among them spoke|Venetus A Scholia 3 Aristarchus according to Kotiaeus|this multitext…|
+
+
+**Commentary**
+
+|Source|Commentary|Translation|
+|:---|:---|:---|
+|Kotiaeus|πρῶτον μὲν οὖν τί ἂν καθέζοιτο τὸν αγκῶνα τετρωμένος ἔπειτα οὕτως ἔρρωται ὤστε ολίγον ὕστερον κάπρον ἀποσφάττειν| So first, why would he be sitting wounded in his elbow and then became so strong that in a little time he kills a boar.|
+|Epaphroditus (Venetus B)|ἐπαφρόδιτος δέ φησιν ὅτι καθεζόμενος ἐδημηγόρει ὅπως μὴ ἕκπυστοι οἱ μῦθοι γένωνται ταπεινοὶ ὄντες,ἢ ὅτι τὸ τραῦμα αὐτὸν ἵστασθαι οὐκ ἐᾶι|And Epaphroditus says that he (Agamemnon) was speaking sitting down so that his words would not be heard, (the words) being lowly, or that his injury does not allow him to stand|
