@@ -128,8 +128,10 @@ Reconstructions
 - Look for similar phraseology in other passages of Homeric texts.  Are there trends?
 
 ##Implications
+ 
+Each multiformity has their own implications
+- scholarly arguments
 - Agamemnon's character
-- Each multiformity has their own implications
 
 ----
 #Citations
