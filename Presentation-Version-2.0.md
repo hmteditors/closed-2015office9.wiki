@@ -129,7 +129,7 @@ Reconstructions
 
 ##Implications
 - Agamemnon's character
-- 
+- Each multiformity has their own implications
 
 ----
 #Citations
