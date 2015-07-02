@@ -5,3 +5,12 @@
 |τοῖσι δ' <span style="color:red">ἀνισταμενος</span> μετέφη κρέιων αγαμεμνων· μηνίν ἀναστεναχων καὶ ὐφ έλκεος ἄλγεα πάσχων.|And Lord Agamemnon <span style="color:red">standing among them</span> spoke/Groaning over anger and suffering pains because of his wound|Venetus A Scholia 1 Messaliot, Chian, Didymus|this multitext...|
 |<span style="color:red">τοῖσι δ' ἀνισταμενος</span> μετεφη κρεῖων αγαμεμνων·|And Lord Agamemnon <span style="color:red">standing among them spoke</span>|Zenodotus Venetus A Scholia 2|this multitext states that Agamemnon is explicitly standing|
 |ἀυτόθι εξ έδρης μετεφη κρεῖων αγαμεμνων|There from his seat [Lord Agamemnon] standing among them spoke|Venetus A Scholia 3 Aristarchus according to Kotiaeus|this multitext...|
+
+
+|    |    |    |    |    |    |    |    |    |    |    |    |    |
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+|τοῖσι|δὲ|καὶ|μετέειπεν|ἄναξ|ἀνδρῶν|αγαμεμνων|αὐτόθεν|ἐξ|έδρης|οὐδ'|   |ἐν|μέσσοισιν|ἀναστάς|
+|τοῖσι|δὲ|καὶ|μετέειπεν|ἂναξ|ἀνδρων|αγαμεμνων|ἀυτοθεν|ἐξ|έδρης|ὁ|δ᾽|έν|μέσσοισι|ἀναστάς|
+|τοῖσι|δ'|ἀνισταμενος|μετέφη|κρέιων|αγαμεμνων·|μηνίν|ἀναστεναχων|και|ὐφ|έλκεος|ἄλγεα|πάσχων.|
+|τοῖσι|δ'|ἀνισταμενος|μετεφη|κρεῖων|αγαμεμνων·|    |    |    |   |   |   |   |   |
+|ἀυτόθι|εξ|έδρης|μετεφη|κρεῖων|αγαμεμνων|  |  |  |  |  |  |
