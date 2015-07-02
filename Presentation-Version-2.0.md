@@ -125,7 +125,7 @@ Reconstructions
 
 ##Expand our context 
 - The Venetus B scholia also mention the multiforms **εσταοτος** and **εσταοτως**
-- look for similar phraseology in other passages of Homeric texts.  Are there trends?
+- Look for similar phraseology in other passages of Homeric texts.  Are there trends?
 
 ##Implications
 - Agamemnon's character
