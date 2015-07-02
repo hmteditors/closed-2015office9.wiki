@@ -12,7 +12,7 @@ In this Summer's final morning's Homer Multitext seminar we began to explore the
 Context:
 - Agamemnon comes to the assembly wounded (see Book 11)
 
-στῆ δ᾽ εὐρὰξ σὺν δουρὶ λαθὼν Ἀγαμέμνονα δῖον,      
+      στῆ δ᾽ εὐρὰξ σὺν δουρὶ λαθὼν Ἀγαμέμνονα δῖον,      
 νύξε δέ μιν κατὰ χεῖρα μέσην ἀγκῶνος ἔνερθε,    
 ἀντικρὺ δὲ διέσχε φαεινοῦ δουρὸς ἀκωκή.           
 
@@ -24,15 +24,15 @@ Context:
 The First Four Lines:
 253r 19.76-79
 
-"τοῖσι δὲ καὶ  μετέειπεν ἄναξ Αγαμεμνω αὐτ     
-όθεν ἐξ έδρης, οὐδ' ἐν μέσσοισιν ἀναστάς· ὦ φίλ    
-οι, ἥρωες Δαναοὶ θεράποντες Αρηος     
-ἑσταότος μὲν καλὸν ἀκούειν."
+      "τοῖσι δὲ καὶ  μετέειπεν ἄναξ Αγαμεμνω αὐτ     
+      όθεν ἐξ έδρης, οὐδ' ἐν μέσσοισιν ἀναστάς· ὦ φίλ    
+      οι, ἥρωες Δαναοὶ θεράποντες Αρηος     
+      ἑσταότος μὲν καλὸν ἀκούειν."
 
-"And Lord Agamemnon spoke among them there from his seat,    
-not standing up in the middle of them:    
-'O friends, Danaan heroes, attendants of Ares,   
-it is good to listen to one standing."   
+      "And Lord Agamemnon spoke among them there from his seat,    
+      not standing up in the middle of them:    
+      'O friends, Danaan heroes, attendants of Ares,   
+      it is good to listen to one standing."   
 
 Scholion (Main Scholia 1-3 Venetus A )
 
@@ -40,72 +40,72 @@ Scholion (Main Scholia 1-3 Venetus A )
 Venetus A 
 [Main Scholion 1]
 
-"τοῖσι δὲ καὶ μετέειπεν ἂναξ ἀνδρων αγαμεμνων   
-ἀυτοθεν ἐξ έδρης ὁ δ᾽ένμέσσοισι ἀναστάς;    
-ουτω καὶ παρα ἀριστοφανει ἐν δε τηῖ μασσαλιωτικηῖ    
-καὶ χίαι τοῖσι δ' ἀνισταμενος μετέφη κρέιων αγαμεμνων·   
-μηνίν ἀναστεναχων καὶ ὐφ έλκεος ἄλγεα πάσχων. οὕτως ὁ δίδυμοσ.”   
+      "τοῖσι δὲ καὶ μετέειπεν ἂναξ ἀνδρων αγαμεμνων   
+      ἀυτοθεν ἐξ έδρης ὁ δ᾽ένμέσσοισι ἀναστάς;    
+      ουτω καὶ παρα ἀριστοφανει ἐν δε τηῖ μασσαλιωτικηῖ    
+      καὶ χίαι τοῖσι δ' ἀνισταμενος μετέφη κρέιων αγαμεμνων·   
+      μηνίν ἀναστεναχων καὶ ὐφ έλκεος ἄλγεα πάσχων. οὕτως ὁ δίδυμοσ.”   
  
-"And Lord Agamemnon spoke among them there from his seat,   
-standing up in the middle of them: also in Aristophanes.    
-But in the Massaliot And Chian    
-'standing up among them lord Agamemnon spoke    
-groaning over anger and suffering pains from his wounds'. Thus Didymus.”    
+      "And Lord Agamemnon spoke among them there from his seat,   
+      standing up in the middle of them: also in Aristophanes.    
+      But in the Massaliot And Chian    
+      'standing up among them lord Agamemnon spoke    
+      groaning over anger and suffering pains from his wounds'. Thus Didymus.”    
 
 Venetus A
 [Main Scholion 2]
 
-"αὐτόθεν ἐξ έδρης. ὁτι ζηνοδοτος τοῦτον μὲν οὐκ έγραφεν τον δε προ αυτου μόνον οὕτως,    
-τοῖσι δ' ἀνισταμενος μετεφη κρεῖων αγαμεμνων· ὁ δε αγαμεμνων οὐκ ορθῶς δημηγορεῖ δια      
-την του τραύματος ἀλγηδόνα δι ὁ εμιφέρει ὑποτιμώμενος, καλὸν μεν εστιν ἑστῶτα      
-δημηγορεῖν ὡς δῆλον εστι καθήμενος”     
+      "αὐτόθεν ἐξ έδρης. ὁτι ζηνοδοτος τοῦτον μὲν οὐκ έγραφεν τον δε προ αυτου μόνον οὕτως,    
+      τοῖσι δ' ἀνισταμενος μετεφη κρεῖων αγαμεμνων· ὁ δε αγαμεμνων οὐκ ορθῶς δημηγορεῖ δια      
+      την του τραύματος ἀλγηδόνα δι ὁ εμιφέρει ὑποτιμώμενος, καλὸν μεν εστιν ἑστῶτα      
+      δημηγορεῖν ὡς δῆλον εστι καθήμενος”     
 
-"There from his seat (has the dotted diple) because Zenodotus did not write this,     
-but only the one before    it, thus: 'standing up among them lord Agamemnon spoke.'    
-But Agamemnon does not (up)rightly address the people because of the pain of the wound:   
-therefore he adds making an excuse “it is well for one standing to speak”,    
-as it is clear that he is sitting.”    
+      "There from his seat (has the dotted diple) because Zenodotus did not write this,     
+      but only the one before    it, thus: 'standing up among them lord Agamemnon spoke.'    
+      But Agamemnon does not (up)rightly address the people because of the pain of the wound:   
+      therefore he adds making an excuse “it is well for one standing to speak”,    
+      as it is clear that he is sitting.”    
 
 Venetus A
 [Main Scholion 3]
 
-"εσταστός μὲν καλὸν ἀκοὐειν ; καλῶς ἔχει τοῦ εστῶτος    
-καὶ δημηγοροῦντος ἀκούειν καὶ μὴ ὑποκροὐειν μηδ᾽ ἐμποδίζειν.   
-τοῦτο γὰρ δηλοῖ τὸ ὑβάλλειν χαλεπὸν γὰρ καὶ τῶι πάνυ δεινῶι    
-ἐν ταραχῆ εἰπεῖν. τοῦτο ἀγνοήσας ἀρίσταρχος    
-καὶ οιηθεῖς παραίτησιν τινα ἐκ τοῦ αγαμεμνονος γίνεσθαι    
-παρενέθηκε τὸ ἀυτόθι εξ έδρης; πρῶτον μὲν οὖν τί ἂν καθέζοιτο    
-τὸν αγκῶνα τετρωμένος ἔπειτα οὕτως ἔρρωται ὤστε ολίγον    
-ὕστερον κάπρον ἀποσφάττειν; οὕτως ὁ κοτιαεύς.”   
+      "εσταστός μὲν καλὸν ἀκοὐειν ; καλῶς ἔχει τοῦ εστῶτος    
+      καὶ δημηγοροῦντος ἀκούειν καὶ μὴ ὑποκροὐειν μηδ᾽ ἐμποδίζειν.   
+      τοῦτο γὰρ δηλοῖ τὸ ὑβάλλειν χαλεπὸν γὰρ καὶ τῶι πάνυ δεινῶι    
+      ἐν ταραχῆ εἰπεῖν. τοῦτο ἀγνοήσας ἀρίσταρχος    
+      καὶ οιηθεῖς παραίτησιν τινα ἐκ τοῦ αγαμεμνονος γίνεσθαι    
+      παρενέθηκε τὸ ἀυτόθι εξ έδρης; πρῶτον μὲν οὖν τί ἂν καθέζοιτο    
+      τὸν αγκῶνα τετρωμένος ἔπειτα οὕτως ἔρρωται ὤστε ολίγον    
+      ὕστερον κάπρον ἀποσφάττειν; οὕτως ὁ κοτιαεύς.”   
 
-"it is good to listen to one standing    
-it is good to listen to one standing and speaking    
-and not to interrupt or hinder him:    
-for the “uballein” shows this: for it is difficult   
-for one entirely skilled to speak in a tumult.    
-Aristarchus not recognizing this and thinking that   
-Agamemnon was making some excuse added the “there from his seat.”   
-So first, why would he be sitting when he is wounded in the elbow?   
-Then, he becomes so strong as to kill a boar a little later.    
-Thus Kotiaeus.”   
+      "it is good to listen to one standing    
+      it is good to listen to one standing and speaking    
+      and not to interrupt or hinder him:    
+      for the “uballein” shows this: for it is difficult   
+      for one entirely skilled to speak in a tumult.    
+      Aristarchus not recognizing this and thinking that   
+      Agamemnon was making some excuse added the “there from his seat.”   
+      So first, why would he be sitting when he is wounded in the elbow?   
+      Then, he becomes so strong as to kill a boar a little later.    
+      Thus Kotiaeus.”   
 
 Venetus B
 [Main Scholion B]
 
-"μὴ ἀναστὰς . φησὶ γοῦν ἑξῆς. ἀν δ᾽ ἀγαμέμνων ἵστατο.   
-ἢ οὐ προελθὼν εἰς μέσην τὴν ἐκκλησίαν.   
-ἵν᾽ ἦ ἀναστὰς ἐδημηγόρει (οὐκ) ἐν μέσοις,    
-ἀλλ᾽ ἐκ τῆς ἕδρας τῶν βασιλέων. ἐπαφρόδιτος    
-δέ φησιν ὅτι καθεζόμενος ἐδημηγόρει ὅπως μὴ ἕκπυστοι    
-οἱ μῦθοι γένωνται ταπεινοὶ ὄντες,ἢ ὅτι τὸ τραῦμα    
-αὐτὸν ἵστασθαι οὐκ ἐᾶι”   
+      "μὴ ἀναστὰς . φησὶ γοῦν ἑξῆς. ἀν δ᾽ ἀγαμέμνων ἵστατο.   
+      ἢ οὐ προελθὼν εἰς μέσην τὴν ἐκκλησίαν.   
+      ἵν᾽ ἦ ἀναστὰς ἐδημηγόρει (οὐκ) ἐν μέσοις,    
+      ἀλλ᾽ ἐκ τῆς ἕδρας τῶν βασιλέων. ἐπαφρόδιτος    
+      δέ φησιν ὅτι καθεζόμενος ἐδημηγόρει ὅπως μὴ ἕκπυστοι    
+      οἱ μῦθοι γένωνται ταπεινοὶ ὄντες,ἢ ὅτι τὸ τραῦμα    
+      αὐτὸν ἵστασθαι οὐκ ἐᾶι”   
 
-"Not standing up: at any rate it says later “Agamemnon stood up,”    
-either not coming forth into the middle of the assembly,    
-so that it would be ‘standing up he spoke (not) in the middle of them,    
-but from the seats of the kings’. But Epaphroditus says that he speaks    
-sitting down so that his words would not be heard, being lowly,   
-or because the wound does not allow him to stand.”    
+     "Not standing up: at any rate it says later “Agamemnon stood up,”    
+     either not coming forth into the middle of the assembly,    
+     so that it would be ‘standing up he spoke (not) in the middle of them,    
+     but from the seats of the kings’. But Epaphroditus says that he speaks    
+     sitting down so that his words would not be heard, being lowly,   
+     or because the wound does not allow him to stand.”    
 
 [Main Scholion 1]:http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA253RN-0424.tif&RGN=0.211,0.1029,0.628,0.0391&WID=9000&CVT=JPEG   
 
