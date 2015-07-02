@@ -7,6 +7,8 @@
 |ἀυτόθι εξ έδρης μετεφη κρεῖων αγαμεμνων|There from his seat [Lord Agamemnon] standing among them spoke|Venetus A Scholia 3 Aristarchus according to Kotiaeus|this multitext...|
 
 
+Hexameter
+
 |    |    |    |    |    |    |    |    |    |    |    |    |    |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 |τοῖσι|δὲ|καὶ| |μετέειπεν|ἄναξ| |ἀνδρῶν|αγαμεμνων|αὐτόθεν|ἐξ|έδρης|οὐδ'|   |ἐν|μέσσοισιν|ἀναστάς|+
