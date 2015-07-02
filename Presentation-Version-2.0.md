@@ -30,9 +30,9 @@ Contributors:
 
 -----
 
-τοῖσι δὲ καὶ μετέειπεν ἄναξ ἀνδρῶν
+τοῖσι δὲ καὶ μετέειπεν ἄναξ ἀνδρῶν Αγαμεμνων
 αὐτόθεν ἐξ έδρης, οὐδ' ἐν μέσσοισιν ἀναστάς·
-ὦ φίλοι, ἥρωες Δαναοὶ θεράποντες
+ὦ φίλοι, ἥρωες Δαναοὶ θεράποντες Αρηος
 ἑσταότος μὲν καλὸν ἀκούειν. 
 
 And Lord Agamemnon spoke among them there from his seat, not standing up in the middle of them: “O friends, Danaan heroes, attendants of Ares, it is good to listen to one standing.
