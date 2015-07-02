@@ -9,14 +9,17 @@ Contributors:
 Introduction:   
 In this Summer's final morning's Homer Multitext seminar we began to explore the first four lines (76-79 Book 19 of th eIliad) on Venetus A folio 253 recto in regard to...
     
-Context:
-- Agamemnon comes to the assembly wounded (see Book 11)
+
+Before we get into our text we must first provide some context. The lines of 253 recto that we focus on are the beginning of Agamemnon's apology to Achilles. This is following Achilles' apology to Agamemnon and as such many parallels are apparent between the two especially considering the Ancient Greek traditions attributed to proper apologies. These are outlined in Deborah Beck's chapter on the matter wherein she explains that it was customary for the one giving an apology to stand, speak, and sit with no derivations. Additionally it is important to know that Agamemnon comes to the assembly wounded as seen in Book 11:
 
       στῆ δ᾽ εὐρὰξ σὺν δουρὶ λαθὼν Ἀγαμέμνονα δῖον,      
-νύξε δέ μιν κατὰ χεῖρα μέσην ἀγκῶνος ἔνερθε,    
-ἀντικρὺ δὲ διέσχε φαεινοῦ δουρὸς ἀκωκή.           
+      νύξε δέ μιν κατὰ χεῖρα μέσην ἀγκῶνος ἔνερθε,    
+      ἀντικρὺ δὲ διέσχε φαεινοῦ δουρὸς ἀκωκή.           
 
-"[Koon] came from the side and unobserved at great Agamemnon and stabbed with his spear at the middle arm, underneath the elbow, and the head of the glittering spear cut its way clean through"(book 11, pg 241, ln251-253, Lattimore)
+      "[Koon] came from the side and unobserved at great Agamemnon 
+      and stabbed with his spear at the middle arm, underneath the elbow, 
+      and the head of the glittering spear cut its way clean through"
+      (book 11, pg 241, ln251-253, Lattimore)
 
 - Achilles stands and apologizes
 - Agamemnon's turn to apologize
