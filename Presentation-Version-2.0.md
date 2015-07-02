@@ -130,3 +130,9 @@ Reconstructions
 ##Implications
 - Agamemnon's character
 - 
+
+----
+#Citations
+- Venetus A
+- Venetus B
+- Deborah Beck
