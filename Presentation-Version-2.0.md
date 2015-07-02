@@ -135,9 +135,9 @@ Each multiform has its own implications
 
 ----
 #Citations
-- Venetus A, 253r [253r]
-- Venetus B, 261v
+- Venetus A, [253r]
+- Venetus B, [261v]
 - *[Homeric Conversation]* by Deborah Beck
 
-[253r]:http://www.homermultitext.org/hmt-digital/facs?urn=urn:cite:hmt:msA.253r[261v]: 
-[Homeric Conversation]:http://chs.harvard.edu/CHS/article/display/5544
+[253r]:http://www.homermultitext.org/hmt-digital/facs?urn=urn:cite:hmt:msA.253r
+[261v]:http://www.homermultitext.org/hmt-digital/facs?urn=urn:cite:hmt:msB.261v[Homeric Conversation]:http://chs.harvard.edu/CHS/article/display/5544
