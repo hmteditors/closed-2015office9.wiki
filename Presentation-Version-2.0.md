@@ -137,4 +137,6 @@ Each multiform has its own implications
 #Citations
 - Venetus A
 - Venetus B
-- Deborah Beck
+- *[Homeric Conversation]* by Deborah Beck
+
+[Homeric Conversation]:http://chs.harvard.edu/CHS/article/display/5544
